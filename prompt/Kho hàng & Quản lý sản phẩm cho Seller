@@ -1,0 +1,9 @@
+Tạo Seller Dashboard - Product Management page.
+
+Chức năng:
+- Danh sách sản phẩm của seller (table)
+- Thêm/Sửa/Xóa sản phẩm (form với upload nhiều ảnh)
+- Quản lý kho: Cập nhật stock (số lượng tồn)
+- Lọc và tìm kiếm sản phẩm
+- Hiển thị trạng thái (còn hàng / hết hàng)
+- TypeScript + Tailwind + React Table hoặc simple table

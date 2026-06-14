@@ -1,0 +1,12 @@
+Tôi đang xây dựng sàn thương mại điện tử trái cây bằng React + TypeScript + Tailwind CSS. 
+
+Hãy tạo cho tôi:
+1. File src/App.tsx với routing cơ bản (React Router v6)
+2. File src/components/Layout.tsx gồm: Header (logo, search bar, cart icon, user avatar), Footer
+3. Responsive mobile-first, giao diện tươi sáng, màu chủ đạo xanh lá và cam trái cây.
+
+Yêu cầu:
+- Logo: "Trái Cây Tươi" hoặc "FruitMart"
+- Header có: Logo | Thanh tìm kiếm | Danh mục | Giỏ hàng (có badge số lượng) | Đăng nhập/Avatar
+- Sử dụng React Icons
+- Code sạch, có comment rõ ràng

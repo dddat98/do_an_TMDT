@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "sqlproj: Build info",
+			"type": "process",
+			"command": "dotnet",
+			"args": [
+				"build",
+				"d:/4th year College/Thương mại  điện tử/do_an/info/info.sqlproj"
+			],
+			"problemMatcher": "$sqlproj-problem-matcher",
+			"isBackground": true,
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "Builds the info SQL project"
+		}
+	]
+}

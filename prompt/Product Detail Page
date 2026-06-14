@@ -1,0 +1,12 @@
+Tạo component ProductDetail.tsx cho sàn TMĐT trái cây (React + TypeScript + Tailwind).
+
+Trang bao gồm:
+- Hình ảnh lớn + thumbnail (có thể zoom)
+- Tên sản phẩm, giá/kg, đơn vị, số lượng tồn kho
+- Mô tả chi tiết, nguồn gốc, cách bảo quản
+- Rating & số lượng đánh giá
+- Nút "Thêm vào giỏ hàng" + "Mua ngay"
+- Phần "Sản phẩm liên quan" (gợi ý)
+- Tab: Mô tả | Đánh giá | Chính sách vận chuyển
+
+Responsive, đẹp, tươi sáng, dùng React Icons và Tailwind.

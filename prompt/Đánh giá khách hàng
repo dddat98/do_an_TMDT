@@ -1,0 +1,8 @@
+Tạo Review & Rating component.
+
+Yêu cầu:
+- Form đánh giá sau khi mua hàng (1-5 sao + comment + upload ảnh)
+- Hiển thị danh sách review ở trang chi tiết sản phẩm
+- Tính rating trung bình
+- Phân trang review
+- Chỉ người đã mua mới được đánh giá

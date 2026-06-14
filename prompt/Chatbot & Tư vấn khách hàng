@@ -1,0 +1,8 @@
+Tạo Chatbot component cho website bán trái cây (rule-based trước).
+
+Yêu cầu:
+- Floating chat icon góc phải
+- Cửa sổ chat
+- Các câu trả lời sẵn: Hỏi về mùa trái cây, cách chọn trái cây, chính sách vận chuyển, hoàn tiền...
+- Có thể mở rộng sau dùng API
+- Thiết kế đẹp, hiện đại, Tailwind

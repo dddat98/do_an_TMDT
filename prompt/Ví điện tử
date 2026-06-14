@@ -1,0 +1,8 @@
+Tạo Wallet page và WalletContext cho người dùng.
+
+Yêu cầu:
+- Hiển thị số dư hiện tại
+- Nút "Nạp tiền" (tích hợp PayPal hoặc form giả)
+- Lịch sử giao dịch (nạp, thanh toán, hoàn tiền, rút tiền)
+- Form rút tiền cho Seller
+- TypeScript + Tailwind + Responsive

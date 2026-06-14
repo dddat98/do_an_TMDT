@@ -1,0 +1,128 @@
+src/
+├── assets/                     # Hình ảnh, icon, video
+│   ├── images/
+│   ├── icons/
+│   └── fruits/                 # Ảnh trái cây
+│
+├── components/                 # Các component tái sử dụng
+│   ├── common/                 # Component dùng chung
+│   │   ├── Button.tsx
+│   │   ├── Input.tsx
+│   │   ├── Loading.tsx
+│   │   ├── Modal.tsx
+│   │   └── Toast.tsx
+│   │
+│   ├── layout/                 # Header, Footer, Sidebar
+│   │   ├── Header.tsx
+│   │   ├── Footer.tsx
+│   │   ├── SidebarSeller.tsx
+│   │   └── SidebarAdmin.tsx
+│   │
+│   ├── product/                # Liên quan đến sản phẩm
+│   │   ├── ProductCard.tsx
+│   │   ├── ProductDetail.tsx
+│   │   ├── ProductList.tsx
+│   │   └── ImageSearch.tsx
+│   │
+│   ├── cart/                   # Giỏ hàng
+│   │   ├── CartItem.tsx
+│   │   └── CartSummary.tsx
+│   │
+│   ├── checkout/               # Thanh toán
+│   │   ├── CheckoutForm.tsx
+│   │   ├── PayPalButton.tsx
+│   │   └── OrderSummary.tsx
+│   │
+│   ├── review/                 # Đánh giá
+│   │   ├── ReviewForm.tsx
+│   │   ├── ReviewList.tsx
+│   │   └── RatingStars.tsx
+│   │
+│   ├── wallet/                 # Ví điện tử
+│   │   ├── WalletBalance.tsx
+│   │   └── TransactionHistory.tsx
+│   │
+│   ├── chatbot/                # Chatbot
+│   │   └── ChatBot.tsx
+│   │
+│   ├── qr/                     # Quét mã QR
+│   │   ├── QRGenerator.tsx
+│   │   └── QRScanner.tsx
+│   │
+│   └── ui/                     # Component UI nhỏ
+│
+├── pages/                      # Các trang chính
+│   ├── auth/                   # Xác thực
+│   │   ├── Login.tsx
+│   │   ├── Register.tsx
+│   │   └── ForgotPassword.tsx
+│   │
+│   ├── buyer/                  # Trang cho người mua
+│   │   ├── Home.tsx
+│   │   ├── ProductDetail.tsx
+│   │   ├── Cart.tsx
+│   │   ├── Checkout.tsx
+│   │   ├── Orders.tsx
+│   │   ├── Wallet.tsx
+│   │   ├── Returns.tsx        # Hoàn trả hàng
+│   │   └── Profile.tsx
+│   │
+│   ├── seller/                 # Trang cho người bán
+│   │   ├── Dashboard.tsx
+│   │   ├── Products.tsx       # Quản lý sản phẩm + kho
+│   │   ├── AddProduct.tsx
+│   │   ├── Orders.tsx
+│   │   ├── Inventory.tsx      # Kho hàng
+│   │   ├── Vouchers.tsx       # Mã giảm giá
+│   │   ├── Earnings.tsx       # Doanh thu, phí bán hàng
+│   │   └── Withdraw.tsx
+│   │
+│   ├── admin/                  # Trang quản trị
+│   │   ├── Dashboard.tsx
+│   │   ├── Users.tsx
+│   │   ├── Products.tsx
+│   │   ├── Orders.tsx
+│   │   ├── Vouchers.tsx
+│   │   ├── Reports.tsx
+│   │   ├── Returns.tsx        # Duyệt hoàn tiền
+│   │   └── Settings.tsx
+│   │
+│   └── shared/
+│       └── NotFound.tsx
+│
+├── context/                    # Context API
+│   ├── AuthContext.tsx
+│   ├── CartContext.tsx
+│   ├── WalletContext.tsx
+│   └── ThemeContext.tsx
+│
+├── hooks/                      # Custom hooks
+│   ├── useAuth.ts
+│   ├── useCart.ts
+│   ├── useFetch.ts
+│   └── useImageSearch.ts
+│
+├── services/                   # API calls
+│   ├── api.ts
+│   ├── authService.ts
+│   ├── productService.ts
+│   ├── orderService.ts
+│   ├── paymentService.ts      # PayPal
+│   ├── walletService.ts
+│   └── qrService.ts
+│
+├── utils/                      # Hàm tiện ích
+│   ├── formatCurrency.ts
+│   ├── calculateShipping.ts   # Tính phí vận chuyển
+│   ├── validateVoucher.ts
+│   ├── taxCalculator.ts       # Thuế sản phẩm
+│   └── constants.ts
+│
+├── routes/                     # Định tuyến
+│   └── index.tsx               # Protected routes theo role
+│
+├── types/                      # TypeScript interfaces
+│   ├── index.ts                # User, Product, Order, etc.
+│   └── api.types.ts
+│
+└── App.tsx

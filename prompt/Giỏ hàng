@@ -1,0 +1,10 @@
+Tạo component ShoppingCart.tsx và CartContext cho sàn thương mại điện tử trái cây.
+
+Yêu cầu:
+- Hiển thị danh sách sản phẩm trong giỏ (ảnh, tên, giá, số lượng, tổng)
+- Nút tăng/giảm/xóa sản phẩm
+- Tính tổng tiền tạm tính
+- Phần áp dụng mã giảm giá (Voucher)
+- Tính phí vận chuyển (theo tỉnh/thành phố)
+- Nút "Tiếp tục thanh toán"
+- Sử dụng Context API hoặc Redux, TypeScript, Tailwind

@@ -1,0 +1,14 @@
+Prompt cho Tìm kiếm theo hình ảnh + Đọc thông tin từ hình ảnh:
+
+Tạo component ImageSearch.tsx cho sàn TMĐT.
+
+- Nút "Tìm kiếm bằng hình ảnh"
+- Upload ảnh → Gọi API (giả lập hoặc dùng Google Vision / TensorFlow)
+- Hiển thị kết quả sản phẩm tương tự
+- Hỗ trợ đọc text từ ảnh (ví dụ: ảnh hóa đơn hoặc nhãn trái cây)
+
+Prompt cho Quét mã QR:
+
+Tạo QR Code feature:
+1. Tạo QR cho từng sản phẩm (chứa link chi tiết hoặc thông tin)
+2. Component quét QR bằng camera (sử dụng react-qr-code hoặc html5 qr scanner)

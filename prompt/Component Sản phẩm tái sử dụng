@@ -1,0 +1,8 @@
+Tạo component ProductCard.tsx cho sàn thương mại điện tử trái cây.
+
+Yêu cầu:
+- Props: id, name, price, unit (kg/hộp), image, rating, discount?, stock
+- Hiển thị: Ảnh (hover scale), tên sản phẩm, giá, đơn vị, rating (sao), nút "Thêm vào giỏ"
+- Có badge "Giảm giá" nếu có discount
+- Thiết kế đẹp, hover effect mượt, màu sắc tươi sáng
+- Code TypeScript + Tailwind

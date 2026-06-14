@@ -1,0 +1,11 @@
+Tạo trang Checkout.tsx và tích hợp thanh toán PayPal cho sàn TMĐT trái cây.
+
+Bao gồm:
+- Form thông tin nhận hàng (địa chỉ, số điện thoại)
+- Tóm tắt đơn hàng
+- Hiển thị: Tổng tiền hàng + Phí vận chuyển + Thuế + Voucher - Tổng thanh toán
+- Các phương thức thanh toán: PayPal, Ví điện tử, COD
+- Tích hợp PayPal Buttons (sandbox)
+- Xử lý sau khi thanh toán thành công (redirect và tạo order)
+
+Dùng TypeScript + Tailwind.

@@ -1,0 +1,23 @@
+Tạo component Homepage (src/pages/Home.tsx) cho sàn TMĐT trái cây.
+
+Giao diện gồm các section sau, thiết kế đẹp, hiện đại, nhiều hình ảnh trái cây tươi:
+
+1. **Hero Banner** (fullscreen hoặc lớn): 
+   - Hình nền trái cây tươi sáng
+   - Tiêu đề: "Trái Cây Tươi Ngon - Giao Tận Nơi"
+   - Subtitle: "Nguồn trái cây sạch từ nông trại Việt Nam"
+   - Nút "Mua Ngay" và "Xem Danh Mục"
+
+2. **Danh mục trái cây** (Category Grid):
+   - 6-8 card: Táo, Cam, Chuối, Thanh Long, Dừa, Xoài, Nho, Dâu...
+   - Mỗi card có icon/hình + tên
+
+3. **Sản phẩm nổi bật** (Featured Products):
+   - Grid 4 cột (responsive)
+   - Mỗi sản phẩm: ảnh, tên, giá/kg, rating sao, nút "Thêm vào giỏ"
+
+4. **Ưu đãi hôm nay** (Flash Sale hoặc Voucher banner)
+
+5. **Lý do chọn chúng tôi** (4 cột nhỏ): Tươi ngon, Giao nhanh, An toàn, Giá tốt
+
+Sử dụng Tailwind CSS, React Icons, responsive hoàn toàn. Code sạch, có comment, dùng TypeScript.

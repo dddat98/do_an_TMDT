@@ -1,0 +1,7 @@
+Tạo component VoucherSystem cho sàn TMĐT.
+
+Bao gồm:
+- Form áp dụng mã giảm giá trong giỏ hàng
+- Component Admin/Seller tạo voucher: code, % giảm hoặc giảm cố định, giá trị đơn tối thiểu, hạn sử dụng, số lượng
+- Kiểm tra voucher hợp lệ (chưa hết hạn, còn số lượng, đạt min order)
+- Hiển thị thông báo lỗi/success

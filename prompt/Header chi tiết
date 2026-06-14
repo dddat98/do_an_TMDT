@@ -1,0 +1,11 @@
+Tạo component Header.tsx cho website bán trái cây.
+
+Bao gồm:
+- Logo trái cây + tên "FruitMart"
+- Thanh tìm kiếm (có icon search)
+- Dropdown Danh mục trái cây
+- Icon Giỏ hàng (có badge đỏ hiển thị số lượng)
+- Icon Người dùng (avatar + dropdown: Hồ sơ, Đơn hàng, Đăng xuất)
+- Responsive: Mobile menu (hamburger)
+- Sử dụng Tailwind + React Router Link + React Icons
+- Fixed header khi scroll
